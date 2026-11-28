@@ -4,7 +4,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=ndirituart&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105917777%3Fu%3Dc294fa57e3780fe4374d2fe9d78bff734d541ed0%26v%3D4" alt="ndirituart hero visual" />
 </p>
 
-**Patience** · Frontend or full-stack engineer
+**Patience** · Backend Developer or FullStack Developer & Data/ML Scientist
 
 ## Runtime notes
 
