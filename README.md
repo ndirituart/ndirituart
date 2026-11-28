@@ -1,11 +1,51 @@
-- 👋 Hi, I’m Patience Njeri Ndiritu
-- 👀 I’m interested in coding, sciences, poetry and paintings
-- 🌱 I done with my BSc. of Applied Computer Science at Daystar University
-- 💞️ Currently employed as a Full Stack Developer, however, I am open to work on data science, ML projects and any website development projects
-- Previous job titles and work experience: Laravel Backend Developer, Mobile Developer Kotlin X Firebase database, Website Developer using Vue.js X Laravel for Backend and Mpesa Daraja for Payment
-- 📫 How to reach me EMAIL ndiritupatience002@gmail.com
-- I love playing and watching hockey
-<!---
-ndirituart/ndirituart is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Systems profile
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=ndirituart&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105917777%3Fu%3Dc294fa57e3780fe4374d2fe9d78bff734d541ed0%26v%3D4" alt="ndirituart hero visual" />
+</p>
+
+**Patience** · Frontend or full-stack engineer
+
+## Runtime notes
+
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = Nairobi, Kenya
+PUBLIC_REPOS = 15
+COMMUNITY   = 37 followers</code></pre>
+
+Coding &amp; art
+
+## Service toolkit
+
+<p><code>ndirituart@github:~$ toolbox --list</code></p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=ndirituart&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105917777%3Fu%3Dc294fa57e3780fe4374d2fe9d78bff734d541ed0%26v%3D4" alt="ndirituart stack visual" />
+</p>
+
+## System signals
+
+<table>
+<tr><td align="center"><b>15</b><br/><sub>repos</sub></td><td align="center"><b>18</b><br/><sub>stars</sub></td><td align="center"><b>258</b><br/><sub>contributions</sub></td></tr>
+</table>
+
+## Reliable work
+
+- [Expense-Tracker-using-Rust-integrated-with-SQL-Database](https://github.com/ndirituart/Expense-Tracker-using-Rust-integrated-with-SQL-Database) — open source · 1 stars
+- [Zara-Shopping](https://github.com/ndirituart/Zara-Shopping) — open source · 1 stars
+- [Zemo-Hiring](https://github.com/ndirituart/Zemo-Hiring) — Python · 1 stars
+- [guy-in-finance](https://github.com/ndirituart/guy-in-finance) — HTML · 1 stars
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ndirituart&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105917777%3Fu%3Dc294fa57e3780fe4374d2fe9d78bff734d541ed0%26v%3D4" alt="ndirituart heatmap visual" />
+</p>
+
+## Open a channel
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=ndirituart&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105917777%3Fu%3Dc294fa57e3780fe4374d2fe9d78bff734d541ed0%26v%3D4" alt="ndirituart social visual" />
+</p>
+
+<a href="https://github.com/ndirituart">GitHub</a> · <a href="https://wordpress.com/post/patiencendiritu.wordpress.com/52">Website</a> · <a href="https://x.com/m0mmyl0vesh1m">X</a>
+
+<p align="center"><sub>Patience · Backend profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
