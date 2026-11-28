@@ -8,7 +8,7 @@
 
 ## Runtime notes
 
-<pre><code>ROLE        = Frontend or full-stack engineer
+<pre><code>ROLE        = Backend Developer or FullStack Developer & Data/ML Scientist
 LOCATION    = Nairobi, Kenya
 PUBLIC_REPOS = 15
 COMMUNITY   = 37 followers</code></pre>
