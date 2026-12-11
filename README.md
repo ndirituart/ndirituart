@@ -8,7 +8,7 @@
 
 ## Runtime notes
 
-<pre><code>ROLE        = Backend Developer or FullStack Developer & Data/ML Scientist
+<pre><code>ROLE        = Backend / FullStack Developer & Data/ML Scientist
 LOCATION    = Nairobi, Kenya
 PUBLIC_REPOS = 15
 COMMUNITY   = 37 followers</code></pre>
@@ -32,9 +32,9 @@ Coding &amp; art
 ## Reliable work
 
 - [Expense-Tracker-using-Rust-integrated-with-SQL-Database](https://github.com/ndirituart/Expense-Tracker-using-Rust-integrated-with-SQL-Database) — open source · 1 stars
-- [Zara-Shopping](https://github.com/ndirituart/Zara-Shopping) — open source · 1 stars
-- [Zemo-Hiring](https://github.com/ndirituart/Zemo-Hiring) — Python · 1 stars
-- [guy-in-finance](https://github.com/ndirituart/guy-in-finance) — HTML · 1 stars
+- [Appointment-Booking-Healthcare-System](https://github.com/ndirituart/Appointment-Booking-System) - open source · 1 stars
+- [KEMIS](https://github.com/ndirituart/KEMIS) - HTML, C#, JavaScript, Python · 1 stars
+- [Data Science & AI by CyberShujaa](https://github.com/ndirituart/Data-Science-AI-by-CyberShujaa)  - Python, Excel, Tableau and PowerBi · 1 stars
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=ndirituart&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F105917777%3Fu%3Dc294fa57e3780fe4374d2fe9d78bff734d541ed0%26v%3D4" alt="ndirituart heatmap visual" />
